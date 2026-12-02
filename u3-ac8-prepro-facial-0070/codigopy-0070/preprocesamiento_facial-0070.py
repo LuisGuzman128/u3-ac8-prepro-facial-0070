@@ -168,3 +168,4 @@ def ejecutar_guia_completa(ruta_img, prefijo, nombre_caso):
 if __name__ == '__main__':
     ejecutar_guia_completa(os.path.join('imagenes-0070', 'escultor 0070.jpeg'), 'escultor', 'Caso 26-A: Escultor')
     ejecutar_guia_completa(os.path.join('imagenes-0070', 'pintor 0070.jpeg'), 'pintor', 'Caso 26-B: Pintor')
+    print("Axel Guzman 0070")
